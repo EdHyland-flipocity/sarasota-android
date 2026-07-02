@@ -1,5 +1,19 @@
-*.db
-*.apk
-.gradle/
+# Build outputs
+app/build/
 build/
+
+# Release files - use GitHub Releases instead
+app/release/
+
+# Local config
 local.properties
+*.jks
+*.keystore
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
