@@ -1,4 +1,4 @@
-package com.flipocity.treasurecoast;
+package com.flipocity.sarasota;
 
 import android.annotation.SuppressLint;
 import android.content.Intent;
@@ -41,7 +41,7 @@ import java.util.concurrent.Executors;
 public class MainActivity extends AppCompatActivity {
 
     private static final String TAG = "TreasureCoast";
-    private static final String DB_URL = "https://github.com/EdHyland-flipocity/treasure-coast-android/releases/latest/download/treasure_coast.db";
+    private static final String DB_URL = "https://github.com/EdHyland-flipocity/sarasota-android/releases/latest/download/sarasota.db";
     private static final String PREFS_NAME = "FlipocityPrefs";
     private static final String PREF_DB_DATE = "db_downloaded_date";
     private static final String PREF_SHOW_SUPPORT = "show_support_card";
@@ -319,7 +319,7 @@ public class MainActivity extends AppCompatActivity {
     private void showSupportCard() {
         new AlertDialog.Builder(this)
             .setTitle("Support Flipocity Analytics")
-            .setMessage("Treasure Coast Intelligence is free and open source.\n\nIf this app saves you time or helps you find deals, consider supporting development for $1/month on Patreon. Every contribution helps keep the data fresh and the platform growing.\n\nNo obligation — the app is always free.")
+            .setMessage("Sarasota Intelligence is free and open source.\n\nIf this app saves you time or helps you find deals, consider supporting development for $1/month on Patreon. Every contribution helps keep the data fresh and the platform growing.\n\nNo obligation — the app is always free.")
             .setPositiveButton("Support on Patreon", (d, w) -> {
                 Intent intent = new Intent(Intent.ACTION_VIEW,
                     android.net.Uri.parse("https://www.patreon.com/flipocityanalytics"));
